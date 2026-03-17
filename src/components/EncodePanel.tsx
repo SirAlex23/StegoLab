@@ -192,7 +192,7 @@ export default function EncodePanel() {
             type={showPassword ? "text" : "password"}
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            placeholder="Minimo 4 caracteres — compartela con el destinatario"
+            placeholder="Mínimo 4 caracteres — compartela con el destinatario"
             className="w-full bg-black/40 border border-slate-700 rounded-xl p-4 pr-12 text-sm text-slate-200 placeholder-slate-600 focus:border-green-500/50 outline-none font-mono transition-all"
           />
           <button
@@ -206,7 +206,7 @@ export default function EncodePanel() {
         <div className="flex items-start gap-2 px-3 py-2 bg-yellow-500/10 border border-yellow-500/20 rounded-xl">
           <AlertCircle className="w-3.5 h-3.5 text-yellow-400 flex-shrink-0 mt-0.5" />
           <p className="text-xs text-yellow-300">
-            El destinatario necesitara esta misma contraseña para descifrar el mensaje. Compartela por un canal seguro separado.
+            El destinatario necesitará esta misma contraseña para descifrar el mensaje. Compártela por un canal seguro separado.
           </p>
         </div>
       </div>

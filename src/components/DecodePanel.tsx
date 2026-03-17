@@ -110,7 +110,7 @@ export default function DecodePanel() {
             type={showPassword ? "text" : "password"}
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            placeholder="Introduce la contraseña que te compartio el emisor..."
+            placeholder="Introduce la contraseña que te compartió el emisor..."
             className="w-full bg-black/40 border border-slate-700 rounded-xl p-4 pr-12 text-sm text-slate-200 placeholder-slate-600 focus:border-purple-500/50 outline-none font-mono transition-all"
           />
           <button
@@ -166,7 +166,7 @@ export default function DecodePanel() {
         <p className="text-xs text-slate-400 leading-relaxed">
           <span className="text-slate-300 font-bold">Seguridad en dos capas:</span>
           <br />
-          <span className="text-purple-400">Capa 1</span> — Esteganografia LSB: extrae los bits ocultos de los pixeles
+          <span className="text-purple-400">Capa 1</span> — Esteganografía LSB: extrae los bits ocultos de los pixeles
           <br />
           <span className="text-purple-400">Capa 2</span> — Cifrado XOR: descifra el contenido con tu contraseña
         </p>

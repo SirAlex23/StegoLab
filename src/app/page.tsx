@@ -56,7 +56,7 @@ export default function Home() {
         <div className="max-w-3xl mx-auto space-y-6">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 border border-slate-700 text-slate-300 text-xs font-bold tracking-widest uppercase">
             <Shield className="w-4 h-4" />
-            Laboratorio de Esteganografia - Técnica LSB
+            Laboratorio de Esteganografía - Técnica LSB
           </div>
 
           <h2 className="text-4xl md:text-6xl font-black tracking-tighter text-white leading-tight">
@@ -69,8 +69,8 @@ export default function Home() {
 
           <p className="text-slate-300 text-base md:text-lg leading-relaxed max-w-xl mx-auto">
             StegoLab utiliza la técnica LSB (Least Significant Bit) para ocultar
-            informacion secreta en los pixeles de una imagen sin alterar su
-            apariencia visual. La misma tecnica usada por actores maliciosos
+            información secreta en los píxeles de una imagen sin alterar su
+            apariencia visual. La misma técnica usada por actores maliciosos
             para exfiltrar datos sin ser detectados.
           </p>
 
@@ -118,7 +118,7 @@ export default function Home() {
         <div className="max-w-2xl mx-auto">
           <div className="bg-slate-900/40 border border-slate-800 rounded-3xl p-8 space-y-8">
             <h3 className="text-lg font-black text-white uppercase tracking-widest">
-              Como funciona la técnica LSB
+              ¿Cómo funciona la técnica LSB?
             </h3>
 
             <div className="space-y-6">
@@ -132,7 +132,7 @@ export default function Home() {
                 {
                   step: "02",
                   title: "El bit menos significativo",
-                  desc: "El ultimo bit de cada canal (LSB) apenas afecta al color. Cambiar 254 por 255 es imperceptible al ojo humano, solo varia 1 en 255.",
+                  desc: "El último bit de cada canal (LSB) apenas afecta al color. Cambiar 254 por 255 es imperceptible al ojo humano, solo varía 1 en 255.",
                   color: "text-blue-400",
                 },
                 {
@@ -143,8 +143,8 @@ export default function Home() {
                 },
                 {
                   step: "04",
-                  title: "Por que solo PNG",
-                  desc: "JPEG usa compresion con perdida que altera los pixeles al guardar, destruyendo los LSBs modificados. PNG conserva los pixeles exactos.",
+                  title: "¿Por qué solo PNG?",
+                  desc: "JPEG usa compresión con pérdida que altera los pixeles al guardar, destruyendo los LSBs modificados. PNG conserva los píxeles exactos.",
                   color: "text-yellow-400",
                 },
               ].map((item) => (
